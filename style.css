@@ -400,3 +400,31 @@ body.light-mode #skills p {
         display: block;
     }
 }
+#menuToggle {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    #menuToggle {
+        display: block;
+        margin: 0 auto 10px;
+    }
+
+    nav a {
+        display: none;
+        margin: 8px;
+    }
+
+    nav.mobile-menu a {
+        display: block;
+    }
+}
+@media (max-width: 600px) {
+    nav:not(.mobile-menu) a {
+        display: none !important;
+    }
+
+    nav.mobile-menu a {
+        display: block !important;
+    }
+}
