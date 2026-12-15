@@ -7,9 +7,15 @@
     <title>Faruk's World</title>
     <link rel="stylesheet" href="style.css">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 
-<body>
+<body><div id="loader">
+    <div class="spinner"></div>
+    <h2>Faruk's World</h2>
+    <p>Loading...</p>
+</div>
+
     <header>
         <h1>Faruk's World</h1>
         <p>Dream Big. Learn Every Day. Build the Future.</p>
@@ -30,15 +36,35 @@
     <p>HELLO, WELCOME TO MY WEBSITE</p>
     <h2>I'm Faruk</h2>
     <img src="Faruk.jpg.jpg" alt="Faruk's Photo" class="profile-photo">
-    <h3>Future Entrepreneur & Technology Learner</h3>
+    <h3><span id="typing"></span></h3>
     <p>
         I believe in learning new things, creating ideas
         and building something meaningful for the world.
     </p>
     <button onclick="showMessage()">Explore My World</button>
+</section><section id="stats" class="reveal">
+    <h2>My Journey in Numbers</h2>
+
+    <div class="stats-container">
+        <div class="stat-box">
+            <h3 class="counter" data-target="5">0</h3>
+            <p>Skills</p>
+        </div>
+
+        <div class="stat-box">
+            <h3 class="counter" data-target="2">0</h3>
+            <p>Projects</p>
+        </div>
+
+        <div class="stat-box">
+            <h3 class="counter" data-target="1">0</h3>
+            <p>Website Built</p>
+        </div>
+    </div>
 </section>
 
-<section id="about">
+
+<section id="about" class="reveal">
     <h2>About Me</h2>
 
     <p>
@@ -62,18 +88,61 @@
     </p>
 </section>
 
-<section id="skills">
+<section id="skills" class="reveal">
     <h2>My Skills</h2>
+<div class="skill">
+    <div class="skill-info">
+        <span>HTML</span>
+        <span>Learning</span>
+    </div>
+    <div class="progress-bar">
+        <div class="progress html"></div>
+    </div>
+</div>
 
-    <p>HTML — Building Website Structure</p>
-    <p>CSS — Creating Modern Designs</p>
-    <p>JavaScript — Making Websites Interactive</p>
-    <p>Problem Solving — Learning Every Day</p>
-    <p>Creative Thinking — Developing New Ideas</p>
+<div class="skill">
+    <div class="skill-info">
+        <span>CSS</span>
+        <span>Learning</span>
+    </div>
+    <div class="progress-bar">
+        <div class="progress css"></div>
+    </div>
+</div>
+
+<div class="skill">
+    <div class="skill-info">
+        <span>JavaScript</span>
+        <span>Learning</span>
+    </div>
+    <div class="progress-bar">
+        <div class="progress javascript"></div>
+    </div>
+</div>
+
+<div class="skill">
+    <div class="skill-info">
+        <span>Problem Solving</span>
+        <span>Learning</span>
+    </div>
+    <div class="progress-bar">
+        <div class="progress problem"></div>
+    </div>
+</div>
+
+<div class="skill">
+    <div class="skill-info">
+        <span>Creative Thinking</span>
+        <span>Learning</span>
+    </div>
+    <div class="progress-bar">
+        <div class="progress creative"></div>
+    </div>
+</div>
 </section>
 
 
-<section id="projects">
+<section id="projects" class="reveal">
     <h2>My Projects</h2>
 
     <div class="project-card">
@@ -95,37 +164,61 @@
 </section>
 
 
-<section id="contact">
+
+
+
+    </main><section id="contact" class="reveal">
     <h2>Contact Me</h2>
 
     <p>Have an idea or want to work together?</p>
-
     <p>I would love to hear from you.</p>
 
-    <a href="mailto:your-email@example.com">
-        <button>Send Me an Email</button>
-    </a>
+    <form id="contactForm">
+        <input
+            type="text"
+            id="contactName"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            id="contactEmail"
+            placeholder="Your Email"
+            required
+        >
+
+        <textarea
+            id="contactMessage"
+            placeholder="Write your message..."
+            rows="5"
+            required
+        ></textarea>
+
+        <button type="submit">Send Message</button>
+        <p id="formStatus"></p>
+    </form>
 </section>
 
-
-
-    </main>
-
 <footer>
-    <h2>Faruk's World</h2>
-    <p>Dream Big. Build Something Extraordinary.</p>
+    <div class="footer-content">
+        <h2>Faruk's World</h2>
+        <p>Dream Big. Learn Every Day. Build the Future.</p>
 
-    <div class="social-links">
-        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
-        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
-        <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+            <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+        </div>
+
+        <div class="footer-line"></div>
+
+        <p class="copyright">
+            © 2026 Faruk's World. All Rights Reserved.
+        </p>
+        <p class="made-with">Created with passion by Faruk</p>
     </div>
-
-    <p class="copyright">
-        © 2026 Faruk's World. All Rights Reserved.
-    </p>
 </footer>
-
 
     <script src="script.js"></script>
     <button id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
